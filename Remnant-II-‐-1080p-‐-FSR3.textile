@@ -1,6 +1,7 @@
 !https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse2.mm.bing.net%2Fth%3Fid%3DOIP.Qhdb1YGh7lWdr6WkHFACIwHaEK%26pid%3DApi&f=1&ipt=379bbef210e728c0ffd4c41d81ec0a055c8aab33214a320378cff6f8cdd1e5e3&ipo=images!
 Notes: Avg 40-50 fps outdoors, 60 fps indoors. ~50 fps in Hub.
 
+Resolution = 1920 x 1080
 Motion Blur = Off
 VSync = On
 Framerate = 60 fps
