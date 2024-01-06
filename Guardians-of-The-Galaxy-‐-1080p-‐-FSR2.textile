@@ -22,3 +22,5 @@ Chromatic Aberration = Off
 Lens Flare = Off
 Depth of Field = Off
 Light Scattering = Low
+
+FSR3 Mod: Still buggy.
