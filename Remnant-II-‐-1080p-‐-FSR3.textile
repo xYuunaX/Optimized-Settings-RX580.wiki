@@ -1,3 +1,5 @@
+Notes: Avg 40-50 fps outdoors, 60 fps indoors.
+
 Motion Blur = Off
 VSync = On
 Framerate = 60 fps
@@ -16,8 +18,6 @@ Detailed Shadows = Off
 FOV Modifier = 1.1 (Personal choice)
 Minimize Input Latency = Off
 Optimize Performance in Menus = Off
-
-Notes: Avg 40-50 fps outdoors, 60 fps indoors.
 
 
 
