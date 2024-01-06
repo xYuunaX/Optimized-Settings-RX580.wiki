@@ -1,9 +1,9 @@
 !https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fgpstatic.com%2Facache%2F39%2F47%2F1%2Fus%2Ft620x300-2833e50c7de297d01f6b7e99927e5141.jpg&f=1&nofb=1&ipt=b6463a230ba5cacb2f503f74f934c0848eb7c5ecc4085f13a96e267b7eaa2ddb&ipo=images!
-Notes: Avg 55-60 FPS.
+Notes: Avg 60 FPS, ~55-60 during Heavy scenes.
 
 **[GRAPHICS]**
 
-Vertical Synchronisation = No (Using 3rd party software to limit 60 fps)
+Vertical Synchronisation = Yes
 Screen Resolution = 1920 x 1080
 Resolution Scale = 100%
 Display Mode = Full Screen
@@ -12,7 +12,7 @@ Graphics preset = Custom
 **[ADVANCED SETTINGS]**
 
 Chromatic Aberration = Low (Off*)
-Draw Distance = Low
+Draw Distance = Medium
 Shadow Maps = Medium
 Volumetric Lights = Medium
 Ambient Occlusion = Medium
