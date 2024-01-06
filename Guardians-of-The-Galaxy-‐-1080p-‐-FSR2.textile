@@ -1,0 +1,24 @@
+![](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.cloudflare.steamstatic.com%2Fsteam%2Fapps%2F1088850%2Fcapsule_616x353.jpg%3Ft%3D1661267699&f=1&nofb=1&ipt=6170407486cdbfae89f5beaa472c03f0a66b110965ff4aee89e3b6c83e52c048&ipo=images)
+Notes: Avg 30-50 fps outdoors, 60 fps indoors.
+
+**[DISPLAY]**
+Resolution = 1920 × 1080
+Refresh Rate = 60Hz
+VSYNC = ON
+NVIDIA DLSS = BALANCED FSR2 MOD [https://www.nexusmods.com/cyberpunk2077/mods/3001?tab=files](https://www.nexusmods.com/cyberpunk2077/mods/3001?tab=files)
+DLSS Sharperning = 0%
+
+**[GRAPHICS]**
+Anisotropic Texture Filtering = 16x Anisotropic
+Level of Detail = Low
+Shadow Quality = Low
+Texture Quality = High
+Ray-Traced Reflections = Off
+Ray-Traced Transparent Reflections = Off
+Screen Space Reflections = Off
+Motion Blur = Off
+Radial Blur = Off
+Chromatic Aberration = Off
+Lens Flare = Off
+Depth of Field = Off
+Light Scattering = Low
