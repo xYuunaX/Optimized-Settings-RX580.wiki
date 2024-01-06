@@ -5,7 +5,7 @@ Motion Blur = Off
 VSync = On
 Framerate = 60 fps
 
-Upscaler = FSR3 Mod
+Upscaler = FSR3 Mod "https://www.patreon.com/LukeFZ":https://www.patreon.com/LukeFZ
 Upscaler Quality = Balanced
 Upscaler Sharpening = 1
 
